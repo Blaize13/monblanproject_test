@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+
+    <title>monblanproject</title>
+  </head>
+
+  <body>
+    <header class="profile">
+      <div class="profile__wrapper">
+        <div class="profile__avatar">
+          <img src="./assets/icons/logo.svg" alt="logo" />
+        </div>
+
+        <div class="profile__content">
+          <div class="profile__title-row">
+            <h1 class="profile__title">monblanproject</h1>
+            <span class="profile__badge" aria-hidden="true" style="display:none"></span>
+          </div>
+
+          <div class="profile__stats">
+            <div class="stat">
+              <span>870</span>
+              <p>posts</p>
+            </div>
+
+            <div class="stat">
+              <span>11,787</span>
+              <p>followers</p>
+            </div>
+
+            <div class="stat">
+              <span>112</span>
+              <p>following</p>
+            </div>
+          </div>
+
+          <div class="profile__filter">
+            <span class="profile__label">Date</span>
+
+            <div class="date-field">
+              <input
+                id="fromDate"
+                class="date-field__input"
+                placeholder="From"
+              />
+
+              <button
+                class="date-field__icon date-field__icon--clear"
+                type="button"
+              >
+                <img src="./assets/icons/cross.svg" alt="clear" />
+              </button>
+
+              <button
+                class="date-field__icon date-field__icon--calendar"
+                type="button"
+              >
+                <img src="./assets/icons/calendar.svg" alt="calendar" />
+              </button>
+            </div>
+
+            <div class="date-field">
+              <input id="toDate" class="date-field__input" placeholder="To" />
+
+              <button
+                class="date-field__icon date-field__icon--clear"
+                type="button"
+              >
+                <img src="./assets/icons/cross.svg" alt="clear" />
+              </button>
+
+              <button
+                class="date-field__icon date-field__icon--calendar"
+                type="button"
+              >
+                <img src="./assets/icons/calendar.svg" alt="calendar" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <img class="top-blob" src="./assets/icons/top_blob.svg" alt="Top Blob" />
+
+    <main class="container">
+      <div class="view-toggle">
+        <button class="view-toggle__btn view-toggle__btn--tiles active">
+          <span class="tiles-icon">
+            <span></span><span></span><span></span> <span></span><span></span
+            ><span></span> <span></span><span></span><span></span>
+          </span>
+        </button>
+
+        <button class="view-toggle__btn view-toggle__btn--rows">
+          <img
+            class="icon icon--inactive"
+            src="./assets/icons/rows_icon.svg"
+            alt="rows"
+          />
+          <img
+            class="icon icon--active"
+            src="./assets/icons/rows_icon_active.svg"
+            alt="rows active"
+          />
+        </button>
+      </div>
+
+
+  <section class="posts" id="posts"></section>
+
+  <div class="load-more">
+    <button id="loadMoreBtn">Load more</button>
+  </div>
+
+  <img class="bottom-blob" src="./assets/icons/bottom_blob.svg" alt="Bottom Blob" />
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
